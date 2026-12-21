@@ -1,0 +1,24 @@
+{
+  "name": "s11355014_1221_github_multimediacalculator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s11355014/s11355014_1221_github_MultimediaCalculator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/s11355014/s11355014_1221_github_MultimediaCalculator/issues"
+  },
+  "homepage": "https://github.com/s11355014/s11355014_1221_github_MultimediaCalculator#readme",
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}

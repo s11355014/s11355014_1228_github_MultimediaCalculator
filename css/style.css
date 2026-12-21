@@ -1,0 +1,31 @@
+/* 基本設定與獨立背景透明度 */
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; font-family: Arial, "Microsoft JhengHei", sans-serif; color: #edf6f2; background: #101c25; isolation: isolate; }
+body::before { content: ""; position: fixed; inset: 0; background: url("../images/background.jpg") center / cover no-repeat; opacity: 0.35; z-index: -1; pointer-events: none; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 20px 6%; background: #101c25cc; }
+header a { color: #a9f5b8; text-decoration: none; }
+header span { color: #b9c7cc; font-size: 14px; }
+.hero { min-height: calc(100vh - 65px); display: grid; place-items: center; padding: 24px; }
+.panel, .calculator { background: #15242ee8; border: 1px solid #ffffff26; border-radius: 24px; box-shadow: 0 16px 50px #0005; }
+.panel { width: min(720px, 100%); padding: 56px 30px; text-align: center; }
+.eyebrow { color: #9af0ad; letter-spacing: 3px; font-size: 13px; }
+h1 { font-size: clamp(32px, 6vw, 58px); margin: 18px 0; }
+.panel p { line-height: 1.8; }
+button { font: inherit; cursor: pointer; border: 0; border-radius: 12px; transition: background .15s, transform .15s; }
+button:active { transform: scale(.95); }
+button:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.primary { background: #9af0ad; color: #10241a; font-weight: bold; }
+.panel button { padding: 14px 52px; margin-top: 20px; }
+.calculator { width: min(390px, 100%); padding: 24px; }
+.formula { min-height: 24px; text-align: right; color: #aabdc7; overflow-wrap: anywhere; }
+output { display: block; background: #0b171f; padding: 18px 12px; border-radius: 12px; font-size: clamp(26px, 7vw, 40px); text-align: right; margin: 8px 0 18px; overflow-wrap: anywhere; }
+.keys { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; }
+.keys button { min-height: 58px; background: #30434e; color: white; font-size: 21px; }
+.keys button:hover { background: #45606e; }
+.keys .special { background: #45535d; font-size: 16px; }
+.keys .operator { background: #385d6d; }
+.keys .primary { background: #9af0ad; color: #10241a; }
+.keys .zero { grid-column: span 2; }
+.sound { display: flex; align-items: center; gap: 8px; margin-top: 20px; font-size: 14px; }
+/* 手機版設定 */
+@media (max-width: 480px) { header { padding: 16px; } header span { display: none; } .hero { padding: 14px; } .panel { padding: 36px 16px; } .calculator { padding: 16px; } .keys button { min-height: 52px; } }

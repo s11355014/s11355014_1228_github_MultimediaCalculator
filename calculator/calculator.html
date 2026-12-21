@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多媒體計算機</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="calc-page">
+    <header><strong>多媒體計算機</strong><a href="../index.html">返回首頁</a></header>
+    <main class="hero">
+        <section class="calculator" aria-label="計算機">
+            <p class="eyebrow">CALCULATOR</p>
+            <div id="formula" class="formula" aria-live="polite">&nbsp;</div>
+            <output id="display" aria-live="polite">0</output>
+            <div class="keys">
+                <button data-key="C" class="special">C</button><button data-key="Backspace" class="special">DEL</button><button data-key="%" class="special">%</button><button data-key="/" class="operator">÷</button>
+                <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button><button data-key="*" class="operator">×</button>
+                <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button><button data-key="-" class="operator">−</button>
+                <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button><button data-key="+" class="operator">+</button>
+                <button data-key="0" class="zero">0</button><button data-key=".">.</button><button data-key="=" class="primary">=</button>
+            </div>
+            <label class="sound"><input id="soundToggle" type="checkbox" checked> 播放按鍵音效</label>
+        </section>
+    </main>
+    <audio id="clickSound" src="../sounds/click.wav" preload="auto"></audio>
+    <audio id="resultSound" src="../sounds/result.wav" preload="auto"></audio>
+    <script src="../js/calculator.js"></script>
+</body>
+</html>

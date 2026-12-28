@@ -1,24 +1,31 @@
 {
   "name": "s11355014_1221_github_multimediacalculator",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Multimedia Calculator",
+  "main": "electron-main.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/s11355014/s11355014_1221_github_MultimediaCalculator.git"
+  "build": {
+    "appId": "com.s11355014.multimediacalculator",
+    "productName": "MultimediaCalculator",
+    "win": {
+      "target": [
+        "dir",
+        "portable",
+        "nsis"
+      ]
+    },
+    "files": [
+      "**/*",
+      "!node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}"
+    ]
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/s11355014/s11355014_1221_github_MultimediaCalculator/issues"
-  },
-  "homepage": "https://github.com/s11355014/s11355014_1221_github_MultimediaCalculator#readme",
   "devDependencies": {
-    "electron": "^45.8.2"
+    "electron": "^45.8.2",
+    "electron-builder": "^25.1.8"
   }
 }
